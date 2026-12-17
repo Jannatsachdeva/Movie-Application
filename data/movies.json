@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "The Last Lantern",
+    "genre": "Adventure",
+    "year": 2024,
+    "rating": 8.4,
+    "duration": 128,
+    "icon": "🏮",
+    "description": "A young mapmaker follows a dying light across a drowned kingdom."
+  },
+  {
+    "id": 2,
+    "title": "Orbit of Echoes",
+    "genre": "Sci-Fi",
+    "year": 2025,
+    "rating": 8.7,
+    "duration": 141,
+    "icon": "🪐",
+    "description": "A radio engineer receives her own voice from deep space."
+  },
+  {
+    "id": 3,
+    "title": "Monsoon Letters",
+    "genre": "Romance",
+    "year": 2023,
+    "rating": 7.9,
+    "duration": 116,
+    "icon": "💌",
+    "description": "Two strangers trade notes through a library book all rainy season."
+  },
+  {
+    "id": 4,
+    "title": "Midnight Platform",
+    "genre": "Thriller",
+    "year": 2022,
+    "rating": 8.1,
+    "duration": 109,
+    "icon": "🚆",
+    "description": "A night guard finds a train that is on no timetable."
+  },
+  {
+    "id": 5,
+    "title": "Chai and Chaos",
+    "genre": "Comedy",
+    "year": 2025,
+    "rating": 7.6,
+    "duration": 102,
+    "icon": "☕",
+    "description": "A family tea stall goes to war with a shiny new café."
+  },
+  {
+    "id": 6,
+    "title": "Iron Kabaddi",
+    "genre": "Drama",
+    "year": 2024,
+    "rating": 8.5,
+    "duration": 134,
+    "icon": "🏆",
+    "description": "A retired champion coaches a village team nobody believes in."
+  },
+  {
+    "id": 7,
+    "title": "The Paper Tiger",
+    "genre": "Animation",
+    "year": 2023,
+    "rating": 8.0,
+    "duration": 94,
+    "icon": "🐯",
+    "description": "A folded tiger comes alive to guard a lonely child."
+  },
+  {
+    "id": 8,
+    "title": "Hollow House",
+    "genre": "Horror",
+    "year": 2021,
+    "rating": 7.2,
+    "duration": 98,
+    "icon": "🏚️",
+    "description": "Siblings inherit a home that rearranges its rooms."
+  },
+  {
+    "id": 9,
+    "title": "Desert Circuit",
+    "genre": "Action",
+    "year": 2026,
+    "rating": 7.8,
+    "duration": 121,
+    "icon": "🏍️",
+    "description": "A courier races across the dunes to clear her brother's name."
+  }
+]

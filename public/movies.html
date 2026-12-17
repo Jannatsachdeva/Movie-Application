@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Movies | CineVerse</title>
+  <link href="https://fonts.googleapis.com/css2?family=Limelight&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="header"></header>
+  <main>
+    <h1>Movies</h1>
+    <div class="filters">
+      <input id="search" type="search" placeholder="Search by title" aria-label="Search by title">
+      <select id="genre" aria-label="Genre"><option value="">All genres</option></select>
+      <select id="sort" aria-label="Sort by">
+        <option value="rating">Highest rated</option><option value="year">Newest</option><option value="title">A to Z</option>
+      </select>
+    </div>
+    <div class="grid" id="list"></div>
+    <a class="btn" href="movie.html">Go to movie</a>
+    <a class="btn" href="favorites.html">Favorite movies</a>
+  </main>
+  <footer id="footer"></footer>
+  <script src="/js/common.js"></script>
+<script src="/js/movies.js"></script>
+</body>
+</html>
